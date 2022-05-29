@@ -15,7 +15,7 @@ Estas variables ya tienen un valor por defecto ( el que ya traen), si se quiere 
 
 ***
 
-# **Lonewolf**
+# **LONEWOLF**
 
 ### NSN_VAR_LONEWOLF_ENABLED
 Activa o desactiva la funcion de lonewolf
@@ -28,7 +28,7 @@ Activa o desactiva la funcion de lonewolf
 
 ***
 
-# Control de cliente
+# CLIENTE
 Funciones que limitan variaciones en el cliente durante la mision
 
 ### NSN_VAR_VIEWDISTANCE_FOOT
@@ -46,6 +46,9 @@ Funciones que limitan variaciones en el cliente durante la mision
 
 
 
+***
+
+#WIP
 
 //LIMITE DE RECONEXIONES Y LLEGADAS TARDE 
 missionNamespace SetVariable ["NSN_VAR_LIMIT_RECONECTIONS",true];

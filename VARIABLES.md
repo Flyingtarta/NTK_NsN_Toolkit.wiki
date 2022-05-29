@@ -29,6 +29,9 @@ Funciones que limitan variaciones en el cliente durante la mision
 
 ### NSN_VAR_VIEWDISTANCE_FOOT
 **Maximo viewdistance a pie:**
+
+***
+
 `missionNamespace getvariable ["NSN_VAR_VIEWDISTANCE_FOOT",3000];`
 
 

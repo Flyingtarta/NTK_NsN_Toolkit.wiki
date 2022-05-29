@@ -1,13 +1,19 @@
 
-# Variables que se pueden modificar mediante init.sqf
+# Variables para activar-desactivar funciones del mod
+
 Estas variables ya tienen un valor por defecto ( el que ya traen), si se quiere deshabilitar alguna de estas opciones o modificarla, se puede hacer mediante el init.sqf o el archivo de configuracion adjuntado en el preset de edicion.
 
+# INVENTARIO
 
-## **Limitar inventario para que no puedan agarrar mas de lo que cargan en un principio**
-
+### NSN_VAR_INVENTORY_CHECK
+**Limitar inventario para que no puedan agarrar mas de lo que cargan en un principio**
  `missionNamespace setvariable ["NSN_VAR_INVENTORY_CHECK",true];`
 
-## **Lonewolf**
+### RADIOS (WIP)
+
+
+# **Lonewolf**
+
 ### NSN_VAR_LONEWOLF_ENABLED
 Activa o desactiva la funcion de lonewolf
 `missionNamespace setvariable ["NSN_VAR_LONEWOLF_ENABLED",true]`

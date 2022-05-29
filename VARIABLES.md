@@ -1,5 +1,5 @@
 
-# Variables para activar-desactivar funciones del mod
+**Variables para activar-desactivar funciones del mod**
 
 Estas variables ya tienen un valor por defecto ( el que ya traen), si se quiere deshabilitar alguna de estas opciones o modificarla, se puede hacer mediante el init.sqf o el archivo de configuracion adjuntado en el preset de edicion.
 

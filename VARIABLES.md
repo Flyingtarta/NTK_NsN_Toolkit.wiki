@@ -24,10 +24,10 @@ Activa o desactiva la funcion de lonewolf
 `missionNamespace getvariable ["NSN_VAR_LONEWOLF_DISTANCE",150];`
 
 
-## **Control de cliente**
+# Control de cliente
 Funciones que limitan variaciones en el cliente durante la mision
 
-## NSN_VAR_VIEWDISTANCE_FOOT
+### NSN_VAR_VIEWDISTANCE_FOOT
 **Maximo viewdistance a pie:**
 `missionNamespace getvariable ["NSN_VAR_VIEWDISTANCE_FOOT",3000];`
 

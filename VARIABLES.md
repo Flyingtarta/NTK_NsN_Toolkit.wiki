@@ -45,7 +45,7 @@ Funciones que limitan variaciones en el cliente durante la mision
 
 ***
 
-#LIMITE DE VIDAS POR JUGADOR
+# LIMITE DE VIDAS POR JUGADOR
 
 ### NSN_VAR_LIMITEVIDAS
 Modulo activado (default:true)

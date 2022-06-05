@@ -57,6 +57,17 @@ Limite de cantidad de respawns por persona (default: 2)
 
 ***
 
+# REGLAS DE VEHICULOS
+
+### NSN_FNC_VAR_LIMITE_VEHICULOS
+Activa/desactiva la funcion
+`missionNamespace setvariable [ "NSN_FNC_VAR_LIMITE_VEHICULOS",true];`
+
+### NSN_VAR_VEHICLE_BAN_TIME
+Tiempo en el que previene que un jugador pueda usar un vehiculo de conductor por x cantidad de tiempo ( default 600 segundos) 
+`missionNamespace setvariable [ "NSN_VAR_VEHICLE_BAN_TIME",600]`
+
+***
 #WIP
 
 //LIMITE DE RECONEXIONES Y LLEGADAS TARDE 

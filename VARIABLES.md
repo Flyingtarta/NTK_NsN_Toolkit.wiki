@@ -24,7 +24,7 @@ Activa o desactiva la funcion de lonewolf
 
 ### NSN_VAR_LONEWOLF_DISTANCE
 **Distancia en la que se activa el lonewolf ( distancia maxima al aliado mas cercano)**
-`missionNamespace getvariable ["NSN_VAR_LONEWOLF_DISTANCE",150];`
+`missionNamespace setvariable ["NSN_VAR_LONEWOLF_DISTANCE",150];`
 
 ***
 
@@ -34,17 +34,26 @@ Funciones que limitan variaciones en el cliente durante la mision
 ### NSN_VAR_VIEWDISTANCE_FOOT
 **Maximo viewdistance a pie:**
 
-`missionNamespace getvariable ["NSN_VAR_VIEWDISTANCE_FOOT",3000];`
+`missionNamespace setvariable ["NSN_VAR_VIEWDISTANCE_FOOT",3000];`
 
 
 ### Maximo viewdistance en vehiculo:
-`missionNamespace getvariable ["NSN_VAR_VIEWDISTANCE_veh",5000];`
+`missionNamespace setvariable ["NSN_VAR_VIEWDISTANCE_veh",5000];`
 
 ### Mods extra permitidos ( experimental )
-`missionNamespace getvariable ["allowed_prefixes",[]];`
+`missionNamespace setvariable ["allowed_prefixes",[]];`
 
+***
 
+#LIMITE DE VIDAS POR JUGADOR
 
+### NSN_VAR_LIMITEVIDAS
+Modulo activado (default:true)
+`missionNamespace setvariable ["NSN_VAR_LIMITEVIDAS",true];`
+
+### NSN_VAR_RESPAWN_VIDAS
+Limite de cantidad de respawns por persona (default: 2)
+`missionNamespace setvariable ["NSN_VAR_RESPAWN_VIDAS",2];`
 
 ***
 
